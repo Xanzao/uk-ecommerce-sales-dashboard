@@ -27,4 +27,4 @@ The dashboard analyses sales performance, customers, products and international 
 
 Real transaction data from a UK-based online retailer covering **1 December 2010 to 9 December 2011**.
 
-Source: [keep the UCI link you already pasted here]
+Source: [https://archive.ics.uci.edu/dataset/352/online+retail]
